@@ -1,0 +1,32 @@
+clinte.nx update — my_own_v3 theke neya feature
+==============================================
+
+Ki ki ache ei zip e:
+- fca/                  -> RS Rifat er FCA (rs-rifat v4.1.0), fca-nx er bodle
+- bot/login/login.js    -> ekhon "rs-rifat" load kore
+- package.json          -> "rs-rifat": "file:./fca" (fca-nx bad)
+- dashboard/app.js      -> FCA version ekhon rs-rifat theke dekhay
+- scripts/cmds/music.js       -> music / ms, "music -s <gan>" = music sticker
+- scripts/cmds/bump.js        -> bump
+- scripts/cmds/effect.js      -> message effect (fx)
+- scripts/cmds/react.js       -> message reaction
+- scripts/cmds/postreact.js   -> post reaction
+- scripts/cmds/autoreact.js   -> auto react (purono ta replace hobe)
+- scripts/cmds/assets/msgCard.js -> effect command er jonno lage
+
+Install:
+1. Ei zip ta bot folder er upor unzip koro (file replace hobe).
+2. IMPORTANT: scripts/cmds/reactpost.js file ta DELETE koro.
+   Oitar name "postreact" ar alias "react" — notun react/postreact er
+   sathe name conflict hobe, delete na korle command load e problem hobe.
+3. npm install chalao (npm ci na — package.json bodleche, lock update lagbe).
+4. Bot restart dao.
+
+Note:
+- account.txt / config.json e haat dewa hoy nai, ogula ager motoi thakbe.
+- fca er Windows native file (messagix.dll) ei zip e nai, size komanor jonno.
+  Linux hosting (Railway/panel/Render) e lagbe na, .so file tai use hobe.
+  Windows e chalale my_own_v3 repo theke
+  fca/src/api/socket/e2ee/native/build/messagix.dll file ta oi jaygay bosate hobe.
+- Test kore dekho: music akash / music -s akash / bump / effect fire hello / react love
+  Kono error ashle console log ta pathao.
